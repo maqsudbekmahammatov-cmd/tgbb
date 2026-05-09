@@ -2,9 +2,9 @@ import asyncio
 import os
 from aiogram import Bot, Dispatcher, types, F
 from aiogram.filters import CommandStart
-from yt_dlp import YoutubeDL
+from yt_dlp import YoutubeDLA
 
-TOKEN = "8250582955:AAGse95BG-R3GZLMYIHg-p_AIDaIeO44mTs"
+TOKEN = os.getenv('TOKEN_BOT')
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
 
